@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Variables privadas
+.env
+*.env
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Archivos generados por el servidor
+ServidorFolios/uploads/*
+ServidorFolios/salidas/*
+
+# Mantener las carpetas
+!ServidorFolios/uploads/.gitkeep
+!ServidorFolios/salidas/.gitkeep
+
+# Temporales
+*.descarga
+*.tmp
+folios/app_antes_servidor.py
